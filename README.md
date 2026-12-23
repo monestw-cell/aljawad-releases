@@ -4,7 +4,7 @@
 
 ## التنزيل
 
-آخر نسخة: [aljawad-0.35.0.apk](apk/aljawad-0.35.0.apk)
+آخر نسخة: [aljawad-0.36.0.apk](apk/aljawad-0.36.0.apk)
 
 بيشتغل على أندرويد 8 أو أحدث.
 
